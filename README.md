@@ -8,7 +8,7 @@ This repository contains the data, code and saved predictions for an offline stu
 | --- | --- |
 | [Main experiment (Python)](experiment.py) | How the URLs were processed, how the classifiers were trained, and how their predictions were compared. |
 | [Verify the results (Python)](check_results.py) | How to recompute the reported results from saved predictions without training the models again. |
-| [Results table (CSV)](results/metrics.csv) | The measured scores and error counts for each test split. |
+| [Results table (CSV)](metrics.csv) | The measured scores and error counts for each test split. |
 
 ## Reproduce the findings
 
